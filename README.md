@@ -1,6 +1,6 @@
 # Spero
 
-Spero is a ride-booking platform that helps passengers find and book rides with drivers, similar to PickMe.
+Spero is a ride-booking platform that helps passengers find and book rides with drivers.
 
 ## Features
 
